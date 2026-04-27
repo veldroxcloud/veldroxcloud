@@ -1,16 +1,19 @@
-## Hi there 👋
+***Veldrox Cloud:cloud:***
 
-<!--
-**veldroxcloud/veldroxcloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**• Merhaba,Sunucumuz size 7/24 hizmet vermek için var.**
 
-Here are some ideas to get you started:
+***:question: Biz kimiz?***
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**• Veldrox Cloud size VDS ve Domain hizmeti sunmak için var olan bir yer.**
+
+***• Neden biz?***
+
+**• #Açılıyoruz
+
+Açılışımıza destek olmak için sunucuya gel.Açıldıktan sonra her üyemize sizinalanadınız.veldroxcloud.com.tr domaini sağlayacağız.Teşekkür eder iyi günler dileriz.**
+
+[Link]( https://discord.gg/GZc2HZqsHh )
+
+[Web Sitemiz]( https://veldroxcloud.com.tr )
+
+|| @everyone & @here ||
