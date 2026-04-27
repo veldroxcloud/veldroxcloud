@@ -15,5 +15,3 @@ Açılışımıza destek olmak için sunucuya gel.Açıldıktan sonra her üyemi
 [Link]( https://discord.gg/GZc2HZqsHh )
 
 [Web Sitemiz]( https://veldroxcloud.com.tr )
-
-|| @everyone & @here ||
